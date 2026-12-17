@@ -48,6 +48,7 @@ pacman_packages:
 # Python
 - python
 - python-pip
+- python-uv
 # Go
 - go
 - gopls
